@@ -1,0 +1,3 @@
+Welcome to the Java wiki!
+
+I Amrit Sinha, here I'll be uploading various Java program for learners...
